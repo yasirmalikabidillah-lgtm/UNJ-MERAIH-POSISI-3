@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berstatus Underdog dan Modal Patungan, Tim Softball Putra UNJ Sukses Raih Medali di Bandung - yama.com</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Newsreader (Editorial Serif) & Inter (Crisp UI/Body Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Newsreader', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0B2C6B',
+                            blue: '#1246A8',
+                            red: '#D92626',
+                            ink: '#111827',
+                            muted: '#4B5563',
+                            paper: '#FAFAFA',
+                            line: '#E5E7EB'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Editorial Typography & Newspaper Detailing */
+        body {
+            background-color: #FFFFFF;
+            color: #111827;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+
+        .article-body p {
+            font-size: 1.0625rem; /* 17px */
+            line-height: 1.8;
+            color: #1F2937;
+            margin-bottom: 1.35rem;
+        }
+
+        @media (min-width: 768px) {
+            .article-body p {
+                font-size: 1.125rem; /* 18px */
+                line-height: 1.85;
+            }
+        }
+
+        .editorial-dropcap::first-letter {
+            float: left;
+            font-family: 'Newsreader', Georgia, serif;
+            font-size: 3.85rem;
+            line-height: 0.82;
+            padding-top: 4px;
+            padding-right: 12px;
+            padding-bottom: 2px;
+            font-weight: 800;
+            color: #0B2C6B;
+        }
+
+        .photo-zoom img {
+            transition: transform 0.35s ease;
+        }
+        .photo-zoom:hover img {
+            transform: scale(1.015);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Top Date & Edition Strip -->
+    <div class="border-b border-gray-200 bg-white text-xs text-gray-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <span>Kamis, 24 Desember 2026</span>
+                <span class="text-gray-300">|</span>
+                <span class="font-medium text-gray-700">Edisi Olahraga Kampus</span>
+            </div>
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="#roster-section" class="hover:text-brand-navy transition">Daftar Skuad UNJ</a>
+                <span class="text-gray-300">•</span>
+                <a href="#rekap-turnamen" class="hover:text-brand-navy transition">Hasil Salman Cup</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Editorial Masthead / Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                
+                <!-- Authentic yama.com Logo (Crisp Vector SVG + Local PNG Support) -->
+                <a href="#" class="flex items-center focus:outline-none group" aria-label="Beranda yama.com">
+                    <img 
+                        src="Logo Modern Yama.com Beraksen Biru Merah.png" 
+                        alt="yama.com" 
+                        class="h-9 md:h-11 w-auto object-contain hidden"
+                        onload="this.classList.remove('hidden'); document.getElementById('yama-vector-logo').classList.add('hidden');"
+                        onerror="this.remove();"
+                    >
+                    <svg id="yama-vector-logo" class="h-9 md:h-11 w-auto" viewBox="0 0 265 68" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo yama.com">
+                        <defs>
+                            <linearGradient id="wingBlue" x1="6" y1="14" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#0D47A1"/>
+                                <stop offset="65%" stop-color="#0B2C6B"/>
+                                <stop offset="100%" stop-color="#06193E"/>
+                            </linearGradient>
+                            <linearGradient id="wingRed" x1="20" y1="52" x2="64" y2="10" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#B91C1C"/>
+                                <stop offset="55%" stop-color="#D92626"/>
+                                <stop offset="100%" stop-color="#EF4444"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M5 14.5C13.5 14.5 21.5 16.5 27.5 23.5L35.5 33L25.5 41.5L13.5 26.5C10.5 22.5 8 18.5 5 14.5Z" fill="url(#wingBlue)"/>
+                        <path d="M9 61C15 51.5 21.5 43.5 28.5 35.5L36.5 41.5C29.5 50.5 20.5 57.5 9 61Z" fill="url(#wingBlue)"/>
+                        <path d="M64 10.5C53.5 10.5 46.5 14.5 39.5 23.5L23.5 44.5C31.5 41.5 38.5 36.5 45.5 26.5C50.5 19.5 56.5 14 64 10.5Z" fill="url(#wingRed)"/>
+                        <text x="74" y="47" fill="#0B2C6B" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="37" letter-spacing="-1.4">yama</text>
+                        <circle cx="176.5" cy="43.5" r="3.6" fill="#D92626"/>
+                        <text x="184" y="47" fill="#0B2C6B" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="36" letter-spacing="-1">com</text>
+                    </svg>
+                </a>
+
+                <!-- Editorial Navigation Links -->
+                <nav class="hidden md:flex items-center gap-7 text-xs font-bold tracking-wider uppercase text-gray-700">
+                    <a href="#" class="text-brand-red border-b-2 border-brand-red py-6">Olahraga</a>
+                    <a href="#artikel-utama" class="hover:text-brand-navy py-6 transition">Kampus</a>
+                    <a href="#rekap-turnamen" class="hover:text-brand-navy py-6 transition">Softball &amp; Baseball</a>
+                    <a href="#roster-section" class="hover:text-brand-navy py-6 transition">Skuad &amp; Statistik</a>
+                </nav>
+
+                <!-- Search & Share Controls -->
+                <div class="flex items-center gap-2.5">
+                    <div class="hidden lg:flex items-center bg-gray-100 border border-gray-200 rounded px-3 py-1.5">
+                        <i class="fa-solid fa-magnifying-glass text-gray-400 text-xs mr-2"></i>
+                        <input type="text" id="header-search-input" placeholder="Cari berita olahraga..." class="bg-transparent text-xs text-gray-800 focus:outline-none w-40">
+                    </div>
+                    <button onclick="copyArticleLink()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-gray-700 bg-white border border-gray-300 hover:bg-gray-50 rounded transition">
+                        <i class="fa-solid fa-link text-brand-navy"></i>
+                        <span class="hidden sm:inline">Salin Tautan</span>
+                    </button>
+                    <button id="mobile-nav-toggle" class="md:hidden p-2 text-gray-700 hover:bg-gray-100 rounded" aria-label="Menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-nav-drawer" class="hidden md:hidden py-3 border-t border-gray-100 space-y-2 text-xs font-bold uppercase tracking-wider text-gray-700">
+                <a href="#artikel-utama" class="block py-1.5 text-brand-red">Olahraga Kampus</a>
+                <a href="#rekap-turnamen" class="block py-1.5 hover:text-brand-navy">Rekap Salman Cup</a>
+                <a href="#roster-section" class="block py-1.5 hover:text-brand-navy">Daftar Roster UNJ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Newspaper Content Grid -->
+    <main id="artikel-utama" class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-20">
+        
+        <!-- Breadcrumb & Section Label -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-gray-500 mb-3">
+            <a href="#" class="hover:text-brand-navy">Beranda</a>
+            <span>/</span>
+            <a href="#" class="hover:text-brand-navy">Olahraga</a>
+            <span>/</span>
+            <span class="text-gray-800 font-medium">Softball Mahasiswa</span>
+        </nav>
+
+        <div class="mb-3">
+            <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brand-red">
+                WAWANCARA EKSKLUSIF • SOFTBALL ANTAR-KAMPUS
+            </span>
+        </div>
+
+        <!-- Editorial Headline & Deck -->
+        <header class="max-w-4xl mb-6">
+            <h1 class="font-serif font-extrabold text-3xl sm:text-4xl md:text-[42px] text-brand-ink leading-[1.16] tracking-tight mb-4">
+                Berstatus Underdog dan Modal Patungan, Tim Softball Putra UNJ Sukses Raih Medali di Bandung
+            </h1>
+            <p class="text-base sm:text-lg text-gray-600 leading-relaxed font-normal">
+                Minimnya kompetisi softball mahasiswa di Jabodetabek mendorong skuad putra Universitas Negeri Jakarta bertolak ke Lapangan Lodaya, Bandung. Meski harus urunan biaya akomodasi, mereka pulang membawa medali perunggu Salman Cup.
+            </p>
+        </header>
+
+        <!-- Author Byline & Share Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-4 py-3.5 mb-8 border-y border-gray-200 text-xs sm:text-sm text-gray-600">
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span>Oleh <strong class="text-brand-ink font-semibold">Redaksi yama.com</strong></span>
+                <span class="text-gray-300">•</span>
+                <span>Narasumber: <strong class="text-brand-navy font-semibold">Yatsir Malik Abidillah</strong> (FT UNJ)</span>
+                <span class="text-gray-300 hidden sm:inline">•</span>
+                <span class="text-gray-500">Waktu baca 4 menit</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <span class="text-xs text-gray-400 mr-1 hidden sm:inline">Bagikan:</span>
+                <button onclick="shareWhatsApp()" class="w-8 h-8 rounded-full border border-gray-200 hover:border-emerald-600 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition" title="Bagikan ke WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </button>
+                <button onclick="copyArticleLink()" class="w-8 h-8 rounded-full border border-gray-200 hover:border-brand-navy hover:text-brand-navy flex items-center justify-center text-gray-600 transition" title="Salin Tautan Artikel">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Two-Column Editorial Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            
+            <!-- Left Main Column -->
+            <article class="lg:col-span-8">
+                
+                <!-- FOTO 1: Lead Hero Photo -->
+                <figure class="mb-8 border-b border-gray-200 pb-4 photo-zoom cursor-pointer" onclick="openPhotoModal(this)">
+                    <div class="overflow-hidden bg-gray-100 rounded-sm">
+                        <img 
+                            src="WhatsApp Image 2026-12-24 at 23.25.59 (1).jpeg" 
+                            alt="Skuad Tim Softball Putra UNJ di Lapangan Softball Lodaya Bandung" 
+                            class="w-full h-auto max-h-[500px] object-cover"
+                        >
+                    </div>
+                    <figcaption class="mt-2.5 text-xs sm:text-[13px] text-gray-500 leading-snug flex items-start justify-between gap-4">
+                        <span>
+                            Skuad tim softball putra Universitas Negeri Jakarta (UNJ) berpose bersama usai memastikan peringkat ketiga pada turnamen Salman Cup di Lapangan Softball Lodaya, Bandung. <em class="text-gray-400">(Dok. Tim Softball UNJ)</em>
+                        </span>
+                        <span class="shrink-0 text-gray-400 hover:text-brand-navy"><i class="fa-solid fa-expand"></i></span>
+                    </figcaption>
+                </figure>
+
+                <!-- Article Narrative Body -->
+                <div class="article-body">
+                    <p class="editorial-dropcap">
+                        <strong class="font-bold text-brand-ink">BANDUNG, yama.com</strong> — Minimnya kompetisi softball antarkampus di wilayah Jabodetabek tidak menyurutkan semangat tim softball putra Universitas Negeri Jakarta (UNJ) untuk terus mengasah kemampuan. Begitu mendapat kabar mengenai penyelenggaraan turnamen Salman Cup antarmahasiswa di Lapangan Softball Lodaya, Bandung, tim putra UNJ langsung memastikan keikutsertaan mereka.
+                    </p>
+
+                    <p>
+                        Salah satu penggawa tim, <strong class="font-semibold text-brand-ink">Yatsir Malik Abidillah</strong>, mahasiswa Fakultas Teknik Program Studi Teknologi Rekayasa Otomasi UNJ yang bermain di posisi <em>second base</em>, membagikan kisah perjuangan timnya selama mengikuti ajang tersebut.
+                    </p>
+
+                    <p>
+                        Menurut Yatsir, keputusan turun bertanding ke Bandung berangkat dari kerinduan para pemain akan atmosfer pertandingan resmi antar-perguruan tinggi.
+                    </p>
+
+                    <!-- Clean Editorial Pull Quote -->
+                    <blockquote class="my-7 pl-5 border-l-4 border-brand-red py-1">
+                        <p class="font-serif italic text-xl sm:text-2xl text-brand-ink leading-snug !mb-2">
+                            “Di Jabodetabek sekarang jarang ada turnamen softball antar-mahasiswa. Jadi begitu dapat info ada Salman Cup di Bandung, tim kami langsung memutuskan turun untuk berpartisipasi.”
+                        </p>
+                        <cite class="not-italic text-xs sm:text-sm font-semibold text-gray-500">
+                            — Yatsir Malik Abidillah, Second Base Tim Softball Putra UNJ
+                        </cite>
+                    </blockquote>
+
+                    <h2 class="font-serif font-bold text-2xl sm:text-[26px] text-brand-ink mt-9 mb-4">
+                        Kejutan Tim Underdog di Lapangan Lodaya
+                    </h2>
+
+                    <p>
+                        Datang dengan status <em>underdog</em> karena UNJ memang sudah cukup lama absen dari berbagai turnamen softball belakangan ini, perjalanan tim putra UNJ di Bandung tidaklah mudah. Sejak fase awal, mereka harus berhadapan dengan kampus-kampus yang memiliki tradisi pembinaan softball kuat seperti IPB, Unpad, ITB, dan UPI.
+                    </p>
+
+                    <p>
+                        “Momen paling menegangkan tentu saat melawan tim-tim bagus seperti IPB, Unpad, ITB, dan UPI,” kenang Yatsir.
+                    </p>
+
+                    <!-- FOTO 2: Inline Action Photo -->
+                    <figure class="my-7 border-b border-gray-200 pb-3.5 photo-zoom cursor-pointer" onclick="openPhotoModal(this)">
+                        <div class="overflow-hidden bg-gray-100 rounded-sm">
+                            <img 
+                                src="WhatsApp Image 2026-12-24 at 23.25.59.jpeg" 
+                                alt="Aksi pemain UNJ melempar bola pada pertandingan Salman Cup Bandung" 
+                                class="w-full h-auto max-h-[460px] object-cover"
+                            >
+                        </div>
+                        <figcaption class="mt-2.5 text-xs sm:text-[13px] text-gray-500 leading-snug flex items-start justify-between gap-4">
+                            <span>
+                                Aksi pemain UNJ melepaskan lemparan saat mengawal lini pertahanan pada laga Salman Cup di Lapangan Softball Lodaya, Bandung. <em class="text-gray-400">(Dok. Tim Softball UNJ)</em>
+                            </span>
+                            <span class="shrink-0 text-gray-400 hover:text-brand-navy"><i class="fa-solid fa-expand"></i></span>
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        Namun, kerja keras tim di lapangan berbuah manis. Tim putra UNJ berhasil menumbangkan lawan-lawan tangguh seperti <strong class="font-semibold text-brand-ink">UNISI, ITB, Undip, hingga Unair</strong>. Meski harus mengakui keunggulan Unpad dan UPI, raihan poin tersebut sudah cukup membawa UNJ mengamankan posisi <strong class="font-semibold text-brand-ink">Juara 3 dari 7 tim peserta</strong> dan pulang membawa medali.
+                    </p>
+
+                    <p>
+                        “Perasaan semua teman-teman tentu sangat gembira karena berhasil meraih juara tiga dan membawa pulang medali. Apalagi oleh panitia kami sempat disebut sebagai tim <em>underdog</em>, mengingat UNJ memang sudah jarang mengikuti turnamen softball sekarang-sekarang ini,” tambahnya.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-2xl sm:text-[26px] text-brand-ink mt-9 mb-4">
+                        Pola Latihan dan Chemistry di Luar Lapangan
+                    </h2>
+
+                    <p>
+                        Di balik pencapaian tersebut, Yatsir menjelaskan bahwa timnya menjalani latihan reguler setiap hari Senin dan Kamis. Namun, pola dan intensitas latihan berubah seiring semakin dekatnya jadwal pertandingan.
+                    </p>
+
+                    <p>
+                        “Awalnya porsi latihan lebih fokus ke fisik, lalu bergeser ke pematangan teknik di dalam lapangan. Semakin dekat hari pertandingan, kami juga lebih sering mengajak <em>sparring</em> tim-tim lain,” jelasnya.
+                    </p>
+
+                    <!-- FOTO 3: Inline Dusty Slide Action Photo -->
+                    <figure class="my-7 border-b border-gray-200 pb-3.5 photo-zoom cursor-pointer" onclick="openPhotoModal(this)">
+                        <div class="overflow-hidden bg-gray-100 rounded-sm">
+                            <img 
+                                src="WhatsApp Image 2026-12-25 at 00.14.36.jpeg" 
+                                alt="Duel sliding di base antara pemain UNJ dan lawan di Lapangan Lodaya" 
+                                class="w-full h-auto max-h-[460px] object-cover"
+                            >
+                        </div>
+                        <figcaption class="mt-2.5 text-xs sm:text-[13px] text-gray-500 leading-snug flex items-start justify-between gap-4">
+                            <span>
+                                Momen duel di <em>base</em> penuh debu antara pemain bertahan UNJ dan pelari lawan dalam tensi tinggi turnamen Salman Cup Bandung. <em class="text-gray-400">(Dok. Tim Softball UNJ)</em>
+                            </span>
+                            <span class="shrink-0 text-gray-400 hover:text-brand-navy"><i class="fa-solid fa-expand"></i></span>
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        Sementara untuk urusan kekompakan, Yatsir percaya bahwa <em>chemistry</em> terbangun secara alami lewat intensitas pertemuan dan kebersamaan di luar lapangan. Kebiasaan sederhana seperti nongkrong, makan malam bersama, dan mengobrol santai seusai latihan menjadi kunci cairnya komunikasi mereka saat bertanding.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-2xl sm:text-[26px] text-brand-ink mt-9 mb-4">
+                        Mengatur Jadwal Kuliah Anak Teknik di Tengah Mayoritas Mahasiswa Olahraga
+                    </h2>
+
+                    <p>
+                        Menjadi atlet mahasiswa menuntut manajemen waktu yang ketat, terutama bagi Yatsir yang memiliki latar belakang jurusan berbeda dari mayoritas rekan setimnya. Jika sebagian besar anggota tim berasal dari Fakultas Ilmu Keolahragaan (FIK), Yatsir harus membagi fokusnya dengan jadwal perkuliahan di Fakultas Teknik.
+                    </p>
+
+                    <p>
+                        “Membagi jadwal kuliah itu penting sekali. Karena saya dari Fakultas Teknik, jadwalnya cukup berbeda dengan kebanyakan teman saya yang dari fakultas olahraga. Saya biasanya ada kelas praktik di sore hari, jadi setelah selesai kuliah saya langsung menyusul ke lapangan. Kalau memang benar-benar tidak sempat datang, saya mengganti porsi latihannya secara mandiri di rumah,” tutur Yatsir.
+                    </p>
+
+                    <!-- FOTO 4: Inline Huddle / Mound Coordination Photo -->
+                    <figure class="my-7 border-b border-gray-200 pb-3.5 photo-zoom cursor-pointer" onclick="openPhotoModal(this)">
+                        <div class="overflow-hidden bg-gray-100 rounded-sm">
+                            <img 
+                                src="WhatsApp Image 2026-12-24 at 23.25.59 (2).jpeg" 
+                                alt="Huddle koordinasi pemain UNJ di tengah lapangan" 
+                                class="w-full h-auto max-h-[460px] object-cover"
+                            >
+                        </div>
+                        <figcaption class="mt-2.5 text-xs sm:text-[13px] text-gray-500 leading-snug flex items-start justify-between gap-4">
+                            <span>
+                                Para pemain UNJ melakukan <em>huddle</em> di tengah lapangan untuk menyamakan strategi bertahan di saat-saat krusial pertandingan. <em class="text-gray-400">(Dok. Tim Softball UNJ)</em>
+                            </span>
+                            <span class="shrink-0 text-gray-400 hover:text-brand-navy"><i class="fa-solid fa-expand"></i></span>
+                        </figcaption>
+                    </figure>
+
+                    <h2 class="font-serif font-bold text-2xl sm:text-[26px] text-brand-ink mt-9 mb-4">
+                        Keterbatasan Dukungan dan Target ke Depan
+                    </h2>
+
+                    <p>
+                        Perjuangan tim putra UNJ di Bandung juga diwarnai kemandirian tinggi. Yatsir mengungkapkan bahwa dukungan finansial dari pihak kampus masih sangat terbatas.
+                    </p>
+
+                    <p>
+                        “Dukungan dari kampus tetap kami rasakan, namun masih sangat kecil. Pihak kampus hanya membiayai biaya pendaftaran saja. Sisanya, mulai dari uang transportasi, makan, hingga tempat tinggal selama di Bandung, kami patungan bersama,” ungkapnya.
+                    </p>
+
+                    <!-- FOTO 5: Inline Dugout Support Photo -->
+                    <figure class="my-7 border-b border-gray-200 pb-3.5 photo-zoom cursor-pointer" onclick="openPhotoModal(this)">
+                        <div class="overflow-hidden bg-gray-100 rounded-sm">
+                            <img 
+                                src="WhatsApp Image 2026-12-25 at 00.15.11.jpeg" 
+                                alt="Dukungan rekan tim UNJ dari balik pagar dugout" 
+                                class="w-full h-auto max-h-[460px] object-cover"
+                            >
+                        </div>
+                        <figcaption class="mt-2.5 text-xs sm:text-[13px] text-gray-500 leading-snug flex items-start justify-between gap-4">
+                            <span>
+                                Antusiasme dan dukungan rekan-rekan tim UNJ dari balik pagar <em>dugout</em> yang terus menjaga semangat bertanding sepanjang turnamen. <em class="text-gray-400">(Dok. Tim Softball UNJ)</em>
+                            </span>
+                            <span class="shrink-0 text-gray-400 hover:text-brand-navy"><i class="fa-solid fa-expand"></i></span>
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        Meski dengan segala keterbatasan, medali perunggu dari Salman Cup menjadi pelecut semangat baru bagi skuad UNJ. Yatsir menegaskan bahwa timnya tidak ingin cepat puas dan membidik hasil maksimal di kompetisi berikutnya. “Target kami selanjutnya tentu bisa memenangkan turnamen-turnamen yang diadakan ke depannya,” tutupnya.
+                    </p>
+                </div>
+
+                <!-- Editorial Box Score / Daftar Roster Resmi -->
+                <section id="roster-section" class="mt-12 pt-8 border-t-2 border-brand-ink">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-red">Data &amp; Statistik</span>
+                            <h3 class="font-serif font-bold text-2xl text-brand-ink mt-0.5">
+                                Daftar Roster Tim Softball Putra UNJ – Salman Cup Bandung
+                            </h3>
+                        </div>
+                        <div class="w-full sm:w-56">
+                            <input type="text" id="roster-search" placeholder="Cari nama / nomor..." class="w-full px-3 py-1.5 text-xs border border-gray-300 rounded focus:outline-none focus:border-brand-navy">
+                        </div>
+                    </div>
+
+                    <!-- Jajaran Pelatih Strip -->
+                    <div class="bg-gray-50 border border-gray-200 px-4 py-3 mb-4 text-xs sm:text-sm flex flex-wrap items-center gap-x-6 gap-y-1">
+                        <span class="font-bold uppercase tracking-wider text-gray-500 text-xs">Jajaran Pelatih (Coach):</span>
+                        <span class="font-semibold text-brand-ink">1. Faisal Nur Akbar</span>
+                        <span class="font-semibold text-brand-ink">2. Achwan Wirayudha</span>
+                    </div>
+
+                    <!-- Position Filter Tabs -->
+                    <div class="flex flex-wrap gap-1.5 mb-4 text-xs" id="roster-tabs">
+                        <button data-pos="all" class="roster-tab px-3 py-1.5 font-bold bg-brand-navy text-white rounded-sm">Semua Pemain (16)</button>
+                        <button data-pos="battery" class="roster-tab px-3 py-1.5 font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 rounded-sm">Pitcher &amp; Catcher</button>
+                        <button data-pos="infield" class="roster-tab px-3 py-1.5 font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 rounded-sm">Infield</button>
+                        <button data-pos="outfield" class="roster-tab px-3 py-1.5 font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 rounded-sm">Outfield &amp; Utility</button>
+                    </div>
+
+                    <!-- Classic Sports Newspaper Table -->
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="bg-gray-100 border-b border-gray-200 text-gray-700 uppercase text-[11px] tracking-wider">
+                                    <th class="py-2.5 px-4 font-bold w-24 text-center">No. Punggung</th>
+                                    <th class="py-2.5 px-4 font-bold">Nama Pemain</th>
+                                    <th class="py-2.5 px-4 font-bold">Posisi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="roster-tbody" class="divide-y divide-gray-200">
+                                <!-- Rows injected via JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Article Tags -->
+                <div class="mt-8 pt-5 border-t border-gray-200 flex flex-wrap items-center gap-2 text-xs">
+                    <span class="font-bold text-gray-500 uppercase mr-1">Tag:</span>
+                    <span class="px-2.5 py-1 bg-gray-100 text-gray-700 hover:bg-gray-200 transition cursor-pointer">#SoftballUNJ</span>
+                    <span class="px-2.5 py-1 bg-gray-100 text-gray-700 hover:bg-gray-200 transition cursor-pointer">#SalmanCupBandung</span>
+                    <span class="px-2.5 py-1 bg-gray-100 text-gray-700 hover:bg-gray-200 transition cursor-pointer">#LapanganLodaya</span>
+                    <span class="px-2.5 py-1 bg-gray-100 text-gray-700 hover:bg-gray-200 transition cursor-pointer">#UniversitasNegeriJakarta</span>
+                    <span class="px-2.5 py-1 bg-gray-100 text-gray-700 hover:bg-gray-200 transition cursor-pointer">#OlahragaMahasiswa</span>
+                </div>
+
+                <!-- Clean Reader Comments Section -->
+                <section class="mt-10 pt-8 border-t border-gray-200">
+                    <div class="flex items-center justify-between mb-5">
+                        <h3 class="font-serif font-bold text-xl text-brand-ink">Komentar Pembaca (<span id="comment-total">2</span>)</h3>
+                    </div>
+
+                    <form id="comment-form" class="mb-6 bg-gray-50 p-4 border border-gray-200 space-y-3">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input type="text" id="input-name" required placeholder="Nama Anda" class="px-3 py-2 text-xs sm:text-sm bg-white border border-gray-300 focus:outline-none focus:border-brand-navy">
+                            <input type="text" id="input-affil" placeholder="Afiliasi / Kampus (Opsional)" class="px-3 py-2 text-xs sm:text-sm bg-white border border-gray-300 focus:outline-none focus:border-brand-navy">
+                        </div>
+                        <textarea id="input-msg" rows="2" required placeholder="Tulis tanggapan atau dukungan untuk tim softball UNJ..." class="w-full px-3 py-2 text-xs sm:text-sm bg-white border border-gray-300 focus:outline-none focus:border-brand-navy"></textarea>
+                        <div class="flex justify-end">
+                            <button type="submit" class="px-4 py-2 bg-brand-navy hover:bg-brand-blue text-white text-xs font-bold uppercase tracking-wider transition">
+                                Kirim Komentar
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="comment-list" class="divide-y divide-gray-200 border-t border-gray-200">
+                        <div class="py-4">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-sm text-brand-ink">Dimas Ramadhan <span class="font-normal text-xs text-gray-500">• Alumni FT UNJ</span></span>
+                                <span class="text-xs text-gray-400">1 jam lalu</span>
+                            </div>
+                            <p class="text-sm text-gray-700">Salut sama anak-anak Teknik dan FIK UNJ. Walau berangkat patungan, mental bertandingnya terbukti bisa ngalahin ITB dan Unair.</p>
+                        </div>
+                        <div class="py-4">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-sm text-brand-ink">Salsabila Putri <span class="font-normal text-xs text-gray-500">• Mahasiswa Jakarta</span></span>
+                                <span class="text-xs text-gray-400">3 jam lalu</span>
+                            </div>
+                            <p class="text-sm text-gray-700">Selamat atas medali perunggunya! Semoga ke depan dukungan kampus untuk UKM olahraga semakin diperhatikan.</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <!-- Right Editorial Sidebar (4 Cols, Sticky) -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-8">
+                
+                <!-- Rekap Hasil Turnamen Box -->
+                <div id="rekap-turnamen" class="border border-gray-200 bg-gray-50/70 p-5">
+                    <div class="border-b-2 border-brand-navy pb-2 mb-4 flex items-center justify-between">
+                        <h3 class="font-serif font-bold text-lg text-brand-ink">Rekap Salman Cup</h3>
+                        <span class="text-[11px] font-bold uppercase px-2 py-0.5 bg-brand-red text-white">Juara 3</span>
+                    </div>
+
+                    <dl class="space-y-2.5 text-xs sm:text-sm mb-5">
+                        <div class="flex justify-between py-1 border-b border-gray-200/80">
+                            <dt class="text-gray-500">Lokasi</dt>
+                            <dd class="font-semibold text-brand-ink text-right">Lap. Lodaya, Bandung</dd>
+                        </div>
+                        <div class="flex justify-between py-1 border-b border-gray-200/80">
+                            <dt class="text-gray-500">Peserta</dt>
+                            <dd class="font-semibold text-brand-ink">7 Tim Universitas</dd>
+                        </div>
+                        <div class="flex justify-between py-1 border-b border-gray-200/80">
+                            <dt class="text-gray-500">Capaian UNJ</dt>
+                            <dd class="font-bold text-brand-navy">Peringkat 3 (Medali)</dd>
+                        </div>
+                    </dl>
+
+                    <div class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Catatan Pertandingan UNJ</div>
+                    <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-800">UNJ vs UNISI</span>
+                            <span class="font-bold text-emerald-700">Menang</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-800">UNJ vs ITB</span>
+                            <span class="font-bold text-emerald-700">Menang</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-800">UNJ vs UNDIP</span>
+                            <span class="font-bold text-emerald-700">Menang</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-800">UNJ vs UNAIR</span>
+                            <span class="font-bold text-emerald-700">Menang</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-600">UNJ vs UNPAD</span>
+                            <span class="font-semibold text-brand-red">Kalah</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-white px-3 py-2 border border-gray-200">
+                            <span class="font-semibold text-gray-600">UNJ vs UPI</span>
+                            <span class="font-semibold text-brand-red">Kalah</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Profil Narasumber Box -->
+                <div class="border border-gray-200 p-5 bg-white">
+                    <div class="text-[11px] font-extrabold uppercase tracking-wider text-brand-red mb-1">Profil Narasumber</div>
+                    <h4 class="font-serif font-bold text-lg text-brand-ink">Yatsir Malik Abidillah</h4>
+                    <p class="text-xs text-gray-500 mb-3">Pemain Softball Putra UNJ • No. Punggung #05</p>
+                    <div class="text-xs text-gray-700 space-y-1.5 border-t border-gray-100 pt-3">
+                        <p><span class="text-gray-500">Posisi:</span> <strong>Second Base</strong></p>
+                        <p><span class="text-gray-500">Fakultas:</span> Fakultas Teknik UNJ</p>
+                        <p><span class="text-gray-500">Program Studi:</span> Teknologi Rekayasa Otomasi</p>
+                    </div>
+                </div>
+
+                <!-- Berita Terpopuler -->
+                <div class="border-t-2 border-brand-ink pt-4">
+                    <h3 class="font-serif font-bold text-lg text-brand-ink mb-4">Terpopuler di yama.com</h3>
+                    <ol class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="font-serif font-extrabold text-2xl text-gray-300 leading-none">01</span>
+                            <a href="#artikel-utama" class="text-sm font-semibold text-brand-ink hover:text-brand-red leading-snug transition">
+                                Berstatus Underdog dan Modal Patungan, Tim Softball Putra UNJ Sukses Raih Medali di Bandung
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-serif font-extrabold text-2xl text-gray-300 leading-none">02</span>
+                            <a href="#rekap-turnamen" class="text-sm font-semibold text-gray-700 hover:text-brand-red leading-snug transition">
+                                Evaluasi Kompetisi Softball Mahasiswa di Jabodetabek yang Kian Minim Turnamen
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-serif font-extrabold text-2xl text-gray-300 leading-none">03</span>
+                            <a href="#roster-section" class="text-sm font-semibold text-gray-700 hover:text-brand-red leading-snug transition">
+                                Daftar Lengkap 16 Pemain Skuad Putra UNJ Peraih Perunggu di Lapangan Lodaya
+                            </a>
+                        </li>
+                    </ol>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- Editorial Media Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 text-gray-600">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-gray-200">
+                <div>
+                    <!-- Footer Logo -->
+                    <svg class="h-8 w-auto mb-3" viewBox="0 0 265 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo yama.com">
+                        <path d="M5 14.5C13.5 14.5 21.5 16.5 27.5 23.5L35.5 33L25.5 41.5L13.5 26.5C10.5 22.5 8 18.5 5 14.5Z" fill="#0B2C6B"/>
+                        <path d="M9 61C15 51.5 21.5 43.5 28.5 35.5L36.5 41.5C29.5 50.5 20.5 57.5 9 61Z" fill="#0B2C6B"/>
+                        <path d="M64 10.5C53.5 10.5 46.5 14.5 39.5 23.5L23.5 44.5C31.5 41.5 38.5 36.5 45.5 26.5C50.5 19.5 56.5 14 64 10.5Z" fill="#D92626"/>
+                        <text x="74" y="47" fill="#0B2C6B" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="37" letter-spacing="-1.4">yama</text>
+                        <circle cx="176.5" cy="43.5" r="3.6" fill="#D92626"/>
+                        <text x="184" y="47" fill="#0B2C6B" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="36" letter-spacing="-1">com</text>
+                    </svg>
+                    <p class="text-xs text-gray-500 max-w-md leading-relaxed">
+                        Kanal berita olahraga dan liputan prestasi atlet mahasiswa Indonesia. Menyajikan laporan jurnalistik faktual dari lapangan pertandingan.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-5 text-xs font-semibold text-gray-700">
+                    <a href="#artikel-utama" class="hover:text-brand-navy">Redaksi</a>
+                    <a href="#artikel-utama" class="hover:text-brand-navy">Pedoman Media Siber</a>
+                    <a href="#roster-section" class="hover:text-brand-navy">Data Skuad</a>
+                    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="text-brand-red hover:underline">
+                        Ke Atas ↑
+                    </button>
+                </div>
+            </div>
+            <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+                <p>&copy; 2026 yama.com. Seluruh hak cipta dilindungi undang-undang.</p>
+                <p>Liputan Khusus: Tim Softball Putra Universitas Negeri Jakarta (UNJ)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Photo Lightbox Modal -->
+    <div id="photo-modal" class="fixed inset-0 z-50 hidden bg-black/85 flex items-center justify-center p-4" onclick="closePhotoModal()">
+        <div class="max-w-4xl w-full bg-white rounded-sm overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-4 py-2.5 border-b border-gray-200 bg-gray-50">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-navy">Dokumentasi Foto • yama.com</span>
+                <button onclick="closePhotoModal()" class="text-gray-500 hover:text-brand-red text-sm font-bold px-2 py-0.5">
+                    Tutup ✕
+                </button>
+            </div>
+            <div class="bg-black flex items-center justify-center max-h-[75vh]">
+                <img id="modal-img" src="" alt="Pratinjau Foto" class="max-h-[75vh] w-auto object-contain">
+            </div>
+            <div class="p-4 text-xs sm:text-sm text-gray-700 bg-white border-t border-gray-200" id="modal-caption"></div>
+        </div>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-brand-ink text-white text-xs font-medium px-4 py-3 rounded shadow-lg">
+        Tautan artikel berhasil disalin.
+    </div>
+
+    <script>
+        // 1. Mobile Nav Toggle
+        document.getElementById('mobile-nav-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-nav-drawer').classList.toggle('hidden');
+        });
+
+        // 2. Roster Table Rendering & Filtering
+        const players = [
+            { no: '04', name: 'Rastra Diyan N.', pos: 'Infield & Outfield', group: 'infield' },
+            { no: '05', name: 'Yatsir Malik Abidillah', pos: 'Second Base', group: 'infield', featured: true },
+            { no: '07', name: 'Tegar Bowoleksono', pos: 'Outfield', group: 'outfield' },
+            { no: '12', name: 'Ahmad Zaki', pos: 'Outfield', group: 'outfield' },
+            { no: '13', name: 'Yonatan Deardo S.', pos: 'Outfield', group: 'outfield' },
+            { no: '17', name: 'Irgi Arbiansyah G.', pos: 'First Base', group: 'infield' },
+            { no: '18', name: 'M. Ardy Fauzan', pos: 'Pitcher', group: 'battery' },
+            { no: '19', name: 'M. Andriyansah', pos: 'Second Base', group: 'infield' },
+            { no: '22', name: 'Daffa Erlangga', pos: 'First Base & Catcher', group: 'battery' },
+            { no: '26', name: 'M. Rafi Zaidan', pos: 'Third Base', group: 'infield' },
+            { no: '29', name: 'M. Raditya Akbar', pos: 'First Base & Catcher', group: 'battery' },
+            { no: '31', name: 'Gede Dwi W.', pos: 'Shortstop', group: 'infield' },
+            { no: '42', name: 'M. Arya Wiradinata', pos: 'Pitcher', group: 'battery' },
+            { no: '46', name: 'Khayru Muhammad H.', pos: 'Third Base', group: 'infield' },
+            { no: '79', name: 'Ahmad Rafi Sidqi', pos: 'Utility', group: 'outfield' },
+            { no: '99', name: 'Robbi Alendo I.', pos: 'Outfield', group: 'outfield' }
+        ];
+
+        let activeGroup = 'all';
+        let searchQuery = '';
+
+        function renderRosterTable() {
+            const tbody = document.getElementById('roster-tbody');
+            const filtered = players.filter(p => {
+                const matchGroup = activeGroup === 'all' || p.group === activeGroup;
+                const q = searchQuery.toLowerCase().trim();
+                const matchText = !q || p.name.toLowerCase().includes(q) || p.no.includes(q) || p.pos.toLowerCase().includes(q);
+                return matchGroup && matchText;
+            });
+
+            if (!filtered.length) {
+                tbody.innerHTML = `<tr><td colspan="3" class="py-6 text-center text-gray-500">Data pemain tidak ditemukan.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map((p, idx) => `
+                <tr class="${p.featured ? 'bg-blue-50/70' : (idx % 2 === 1 ? 'bg-gray-50/50' : 'bg-white')} hover:bg-gray-100/70 transition">
+                    <td class="py-2.5 px-4 text-center font-bold ${p.featured ? 'text-brand-red' : 'text-brand-navy'}">${p.no}</td>
+                    <td class="py-2.5 px-4 font-semibold text-brand-ink">
+                        ${p.name}
+                        ${p.featured ? '<span class="ml-2 text-[10px] font-bold uppercase px-1.5 py-0.5 bg-brand-navy text-white rounded-sm">Narasumber</span>' : ''}
+                    </td>
+                    <td class="py-2.5 px-4 text-gray-600 italic">${p.pos}</td>
+                </tr>
+            `).join('');
+        }
+
+        document.querySelectorAll('.roster-tab').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.roster-tab').forEach(b => {
+                    b.classList.remove('bg-brand-navy', 'text-white', 'font-bold');
+                    b.classList.add('bg-gray-100', 'text-gray-700', 'font-medium');
+                });
+                btn.classList.remove('bg-gray-100', 'text-gray-700', 'font-medium');
+                btn.classList.add('bg-brand-navy', 'text-white', 'font-bold');
+                activeGroup = btn.dataset.pos;
+                renderRosterTable();
+            });
+        });
+
+        document.getElementById('roster-search').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderRosterTable();
+        });
+
+        renderRosterTable();
+
+        // 3. Photo Lightbox Modal
+        function openPhotoModal(figureEl) {
+            const img = figureEl.querySelector('img');
+            const caption = figureEl.querySelector('figcaption').innerText;
+            document.getElementById('modal-img').src = img.src;
+            document.getElementById('modal-caption').textContent = caption;
+            document.getElementById('photo-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePhotoModal() {
+            document.getElementById('photo-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closePhotoModal();
+        });
+
+        // 4. Share & Toast Helpers
+        function copyArticleLink() {
+            const temp = document.createElement('input');
+            temp.value = window.location.href;
+            document.body.appendChild(temp);
+            temp.select();
+            try { document.execCommand('copy'); } catch (err) {}
+            document.body.removeChild(temp);
+            showToast('Tautan artikel yama.com berhasil disalin.');
+        }
+
+        function shareWhatsApp() {
+            const text = encodeURIComponent('Berstatus Underdog dan Modal Patungan, Tim Softball Putra UNJ Sukses Raih Medali di Bandung - yama.com');
+            window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener');
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        // 5. Reader Comments Submission
+        let commentCount = 2;
+        document.getElementById('comment-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('input-name').value.trim();
+            const affil = document.getElementById('input-affil').value.trim() || 'Pembaca yama.com';
+            const msg = document.getElementById('input-msg').value.trim();
+            if (!name || !msg) return;
+
+            const item = document.createElement('div');
+            item.className = 'py-4 bg-blue-50/40 px-3';
+            item.innerHTML = `
+                <div class="flex items-center justify-between mb-1">
+                    <span class="font-bold text-sm text-brand-ink">${escapeHtml(name)} <span class="font-normal text-xs text-gray-500">• ${escapeHtml(affil)}</span></span>
+                    <span class="text-xs text-gray-400">Baru saja</span>
+                </div>
+                <p class="text-sm text-gray-700">${escapeHtml(msg)}</p>
+            `;
+            document.getElementById('comment-list').prepend(item);
+            commentCount++;
+            document.getElementById('comment-total').textContent = commentCount;
+            e.target.reset();
+            showToast('Komentar berhasil ditambahkan.');
+        });
+
+        function escapeHtml(str) {
+            return str.replace(/[&<>'"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[m]));
+        }
+    </script>
+</body>
+</html>
